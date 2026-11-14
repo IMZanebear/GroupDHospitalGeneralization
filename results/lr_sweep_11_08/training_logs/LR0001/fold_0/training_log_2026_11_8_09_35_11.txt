@@ -1,0 +1,200 @@
+
+#######################################################################
+Please cite the following paper when using nnU-Net:
+Isensee, F., Jaeger, P. F., Kohl, S. A., Petersen, J., & Maier-Hein, K. H. (2021). nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature methods, 18(2), 203-211.
+#######################################################################
+ 
+2026-11-08 09:35:13.157942: do_dummy_2d_data_aug: False 
+2026-11-08 09:35:13.159262: Using splits from existing split file: /expanse/lustre/scratch/esun3/temp_project/nnUNet_preprocessed/Dataset001_SAMLRUNMC/splits_final.json 
+2026-11-08 09:35:13.160671: The split file contains 5 splits. 
+2026-11-08 09:35:13.161281: Desired fold for training: 0 
+2026-11-08 09:35:13.161776: This split has 24 training and 6 validation cases. 
+
+This is the configuration used by this training:
+Configuration name: 2d
+ {'data_identifier': 'nnUNetPlans_2d', 'preprocessor_name': 'DefaultPreprocessor', 'batch_size': 22, 'patch_size': [384, 384], 'median_image_size_in_voxels': [384.0, 383.0], 'spacing': [0.5208333134651184, 0.5208333134651184], 'normalization_schemes': ['ZScoreNormalization'], 'use_mask_for_norm': [False], 'resampling_fn_data': 'resample_data_or_seg_to_shape', 'resampling_fn_seg': 'resample_data_or_seg_to_shape', 'resampling_fn_data_kwargs': {'is_seg': False, 'order': 3, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_seg_kwargs': {'is_seg': True, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_probabilities': 'resample_data_or_seg_to_shape', 'resampling_fn_probabilities_kwargs': {'is_seg': False, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'architecture': {'network_class_name': 'dynamic_network_architectures.architectures.unet.PlainConvUNet', 'arch_kwargs': {'n_stages': 7, 'features_per_stage': [32, 64, 128, 256, 512, 512, 512], 'conv_op': 'torch.nn.modules.conv.Conv2d', 'kernel_sizes': [[3, 3], [3, 3], [3, 3], [3, 3], [3, 3], [3, 3], [3, 3]], 'strides': [[1, 1], [2, 2], [2, 2], [2, 2], [2, 2], [2, 2], [2, 2]], 'n_conv_per_stage': [2, 2, 2, 2, 2, 2, 2], 'n_conv_per_stage_decoder': [2, 2, 2, 2, 2, 2], 'conv_bias': True, 'norm_op': 'torch.nn.modules.instancenorm.InstanceNorm2d', 'norm_op_kwargs': {'eps': 1e-05, 'affine': True}, 'dropout_op': None, 'dropout_op_kwargs': None, 'nonlin': 'torch.nn.LeakyReLU', 'nonlin_kwargs': {'inplace': True}}, '_kw_requires_import': ['conv_op', 'norm_op', 'dropout_op', 'nonlin']}, 'batch_dice': True} 
+ 
+These are the global plan.json settings:
+ {'dataset_name': 'Dataset001_SAMLRUNMC', 'plans_name': 'nnUNetPlans', 'original_median_spacing_after_transp': [3.6000001430511475, 0.5208333134651184, 0.5208333134651184], 'original_median_shape_after_transp': [20, 384, 383], 'image_reader_writer': 'SimpleITKIO', 'transpose_forward': [0, 1, 2], 'transpose_backward': [0, 1, 2], 'experiment_planner_used': 'ExperimentPlanner', 'label_manager': 'LabelManager', 'foreground_intensity_properties_per_channel': {'0': {'max': 1419.25, 'mean': 363.45684814453125, 'median': 341.0, 'min': 0.0, 'percentile_00_5': 110.44444274902344, 'percentile_99_5': 822.0, 'std': 132.84934997558594}}} 
+ 
+2026-11-08 09:35:15.040141: Unable to plot network architecture: 
+2026-11-08 09:35:15.041121: No module named 'hiddenlayer' 
+2026-11-08 09:35:15.063480:  
+2026-11-08 09:35:15.064404: Epoch 0 
+2026-11-08 09:35:15.065029: Current learning rate: 0.001 
+2026-11-08 09:36:10.424951: train_loss 0.1249 
+2026-11-08 09:36:10.426635: val_loss 0.0 
+2026-11-08 09:36:10.427448: Pseudo dice [0.0] 
+2026-11-08 09:36:10.428135: Epoch time: 55.36 s 
+2026-11-08 09:36:10.428696: Yayy! New best EMA pseudo Dice: 0.0 
+2026-11-08 09:36:12.111331:  
+2026-11-08 09:36:12.112272: Epoch 1 
+2026-11-08 09:36:12.113026: Current learning rate: 0.001 
+2026-11-08 09:37:00.111870: train_loss -0.4263 
+2026-11-08 09:37:00.113431: val_loss -0.7066 
+2026-11-08 09:37:00.114395: Pseudo dice [0.7877] 
+2026-11-08 09:37:00.115060: Epoch time: 48.0 s 
+2026-11-08 09:37:00.115764: Yayy! New best EMA pseudo Dice: 0.0788 
+2026-11-08 09:37:01.570385:  
+2026-11-08 09:37:01.571399: Epoch 2 
+2026-11-08 09:37:01.572196: Current learning rate: 0.00099 
+2026-11-08 09:37:49.612792: train_loss -0.7688 
+2026-11-08 09:37:49.614276: val_loss -0.7724 
+2026-11-08 09:37:49.614970: Pseudo dice [0.8383] 
+2026-11-08 09:37:49.615626: Epoch time: 48.04 s 
+2026-11-08 09:37:49.616146: Yayy! New best EMA pseudo Dice: 0.1547 
+2026-11-08 09:37:51.155314:  
+2026-11-08 09:37:51.156689: Epoch 3 
+2026-11-08 09:37:51.157329: Current learning rate: 0.00099 
+2026-11-08 09:38:39.192214: train_loss -0.8396 
+2026-11-08 09:38:39.193801: val_loss -0.79 
+2026-11-08 09:38:39.194716: Pseudo dice [0.8509] 
+2026-11-08 09:38:39.195392: Epoch time: 48.04 s 
+2026-11-08 09:38:39.195934: Yayy! New best EMA pseudo Dice: 0.2243 
+2026-11-08 09:38:40.650628:  
+2026-11-08 09:38:40.651839: Epoch 4 
+2026-11-08 09:38:40.652561: Current learning rate: 0.00099 
+2026-11-08 09:39:28.687610: train_loss -0.8743 
+2026-11-08 09:39:28.689313: val_loss -0.8326 
+2026-11-08 09:39:28.690045: Pseudo dice [0.8829] 
+2026-11-08 09:39:28.690710: Epoch time: 48.04 s 
+2026-11-08 09:39:28.691363: Yayy! New best EMA pseudo Dice: 0.2902 
+2026-11-08 09:39:30.201602:  
+2026-11-08 09:39:30.202684: Epoch 5 
+2026-11-08 09:39:30.203294: Current learning rate: 0.00098 
+2026-11-08 09:40:18.248480: train_loss -0.8852 
+2026-11-08 09:40:18.249982: val_loss -0.8292 
+2026-11-08 09:40:18.250748: Pseudo dice [0.8799] 
+2026-11-08 09:40:18.251421: Epoch time: 48.05 s 
+2026-11-08 09:40:18.251970: Yayy! New best EMA pseudo Dice: 0.3492 
+2026-11-08 09:40:19.911390:  
+2026-11-08 09:40:19.912719: Epoch 6 
+2026-11-08 09:40:19.913496: Current learning rate: 0.00098 
+2026-11-08 09:41:07.962654: train_loss -0.8978 
+2026-11-08 09:41:07.964153: val_loss -0.831 
+2026-11-08 09:41:07.965021: Pseudo dice [0.8842] 
+2026-11-08 09:41:07.965681: Epoch time: 48.05 s 
+2026-11-08 09:41:07.966267: Yayy! New best EMA pseudo Dice: 0.4027 
+2026-11-08 09:41:09.414633:  
+2026-11-08 09:41:09.416039: Epoch 7 
+2026-11-08 09:41:09.416704: Current learning rate: 0.00097 
+2026-11-08 09:41:57.465240: train_loss -0.9081 
+2026-11-08 09:41:57.466891: val_loss -0.857 
+2026-11-08 09:41:57.467722: Pseudo dice [0.899] 
+2026-11-08 09:41:57.468338: Epoch time: 48.05 s 
+2026-11-08 09:41:57.468937: Yayy! New best EMA pseudo Dice: 0.4523 
+2026-11-08 09:41:58.940982:  
+2026-11-08 09:41:58.942416: Epoch 8 
+2026-11-08 09:41:58.943404: Current learning rate: 0.00097 
+2026-11-08 09:42:47.007967: train_loss -0.9157 
+2026-11-08 09:42:47.009616: val_loss -0.8443 
+2026-11-08 09:42:47.010264: Pseudo dice [0.8915] 
+2026-11-08 09:42:47.010799: Epoch time: 48.07 s 
+2026-11-08 09:42:47.011317: Yayy! New best EMA pseudo Dice: 0.4962 
+2026-11-08 09:42:48.520271:  
+2026-11-08 09:42:48.521416: Epoch 9 
+2026-11-08 09:42:48.522013: Current learning rate: 0.00097 
+2026-11-08 09:43:36.582921: train_loss -0.9193 
+2026-11-08 09:43:36.584591: val_loss -0.8436 
+2026-11-08 09:43:36.585565: Pseudo dice [0.8916] 
+2026-11-08 09:43:36.586205: Epoch time: 48.06 s 
+2026-11-08 09:43:36.586729: Yayy! New best EMA pseudo Dice: 0.5358 
+2026-11-08 09:43:38.008251:  
+2026-11-08 09:43:38.009654: Epoch 10 
+2026-11-08 09:43:38.010393: Current learning rate: 0.00096 
+2026-11-08 09:44:26.069847: train_loss -0.9243 
+2026-11-08 09:44:26.071250: val_loss -0.874 
+2026-11-08 09:44:26.072022: Pseudo dice [0.914] 
+2026-11-08 09:44:26.072747: Epoch time: 48.06 s 
+2026-11-08 09:44:26.073282: Yayy! New best EMA pseudo Dice: 0.5736 
+2026-11-08 09:44:27.521114:  
+2026-11-08 09:44:27.522316: Epoch 11 
+2026-11-08 09:44:27.522978: Current learning rate: 0.00096 
+2026-11-08 09:45:15.580741: train_loss -0.9299 
+2026-11-08 09:45:15.582511: val_loss -0.8553 
+2026-11-08 09:45:15.583154: Pseudo dice [0.8997] 
+2026-11-08 09:45:15.583761: Epoch time: 48.06 s 
+2026-11-08 09:45:15.584294: Yayy! New best EMA pseudo Dice: 0.6062 
+2026-11-08 09:45:16.985317:  
+2026-11-08 09:45:16.986289: Epoch 12 
+2026-11-08 09:45:16.986946: Current learning rate: 0.00096 
+2026-11-08 09:46:05.034156: train_loss -0.9338 
+2026-11-08 09:46:05.035838: val_loss -0.8761 
+2026-11-08 09:46:05.036542: Pseudo dice [0.9153] 
+2026-11-08 09:46:05.037151: Epoch time: 48.05 s 
+2026-11-08 09:46:05.037712: Yayy! New best EMA pseudo Dice: 0.6371 
+2026-11-08 09:46:06.486250:  
+2026-11-08 09:46:06.487441: Epoch 13 
+2026-11-08 09:46:06.488233: Current learning rate: 0.00095 
+2026-11-08 09:46:54.551007: train_loss -0.9328 
+2026-11-08 09:46:54.552600: val_loss -0.8556 
+2026-11-08 09:46:54.553265: Pseudo dice [0.9009] 
+2026-11-08 09:46:54.553882: Epoch time: 48.07 s 
+2026-11-08 09:46:54.554446: Yayy! New best EMA pseudo Dice: 0.6635 
+2026-11-08 09:46:56.208537:  
+2026-11-08 09:46:56.209964: Epoch 14 
+2026-11-08 09:46:56.210925: Current learning rate: 0.00095 
+2026-11-08 09:47:44.271689: train_loss -0.9392 
+2026-11-08 09:47:44.273279: val_loss -0.8755 
+2026-11-08 09:47:44.274110: Pseudo dice [0.9153] 
+2026-11-08 09:47:44.274695: Epoch time: 48.06 s 
+2026-11-08 09:47:44.275258: Yayy! New best EMA pseudo Dice: 0.6887 
+2026-11-08 09:47:45.758923:  
+2026-11-08 09:47:45.760252: Epoch 15 
+2026-11-08 09:47:45.760994: Current learning rate: 0.00095 
+2026-11-08 09:48:33.817181: train_loss -0.939 
+2026-11-08 09:48:33.818785: val_loss -0.8539 
+2026-11-08 09:48:33.819475: Pseudo dice [0.9008] 
+2026-11-08 09:48:33.820088: Epoch time: 48.06 s 
+2026-11-08 09:48:33.820724: Yayy! New best EMA pseudo Dice: 0.7099 
+2026-11-08 09:48:35.309736:  
+2026-11-08 09:48:35.311423: Epoch 16 
+2026-11-08 09:48:35.312128: Current learning rate: 0.00094 
+2026-11-08 09:49:23.392864: train_loss -0.9421 
+2026-11-08 09:49:23.394264: val_loss -0.8751 
+2026-11-08 09:49:23.395068: Pseudo dice [0.9144] 
+2026-11-08 09:49:23.395890: Epoch time: 48.08 s 
+2026-11-08 09:49:23.396482: Yayy! New best EMA pseudo Dice: 0.7303 
+2026-11-08 09:49:24.875402:  
+2026-11-08 09:49:24.876501: Epoch 17 
+2026-11-08 09:49:24.877490: Current learning rate: 0.00094 
+2026-11-08 09:50:12.941048: train_loss -0.9421 
+2026-11-08 09:50:12.942943: val_loss -0.878 
+2026-11-08 09:50:12.943882: Pseudo dice [0.9171] 
+2026-11-08 09:50:12.944565: Epoch time: 48.07 s 
+2026-11-08 09:50:12.945099: Yayy! New best EMA pseudo Dice: 0.749 
+2026-11-08 09:50:14.404516:  
+2026-11-08 09:50:14.405757: Epoch 18 
+2026-11-08 09:50:14.406504: Current learning rate: 0.00093 
+2026-11-08 09:51:02.474157: train_loss -0.9453 
+2026-11-08 09:51:02.475874: val_loss -0.8785 
+2026-11-08 09:51:02.476607: Pseudo dice [0.9177] 
+2026-11-08 09:51:02.477211: Epoch time: 48.07 s 
+2026-11-08 09:51:02.477731: Yayy! New best EMA pseudo Dice: 0.7659 
+2026-11-08 09:51:03.933421:  
+2026-11-08 09:51:03.934441: Epoch 19 
+2026-11-08 09:51:03.935162: Current learning rate: 0.00093 
+2026-11-08 09:51:52.003186: train_loss -0.9476 
+2026-11-08 09:51:52.004708: val_loss -0.8681 
+2026-11-08 09:51:52.005513: Pseudo dice [0.9104] 
+2026-11-08 09:51:52.006197: Epoch time: 48.07 s 
+2026-11-08 09:51:52.006859: Yayy! New best EMA pseudo Dice: 0.7803 
+2026-11-08 09:51:53.478331:  
+2026-11-08 09:51:53.479702: Epoch 20 
+2026-11-08 09:51:53.480425: Current learning rate: 0.00093 
+2026-11-08 09:52:41.547848: train_loss -0.9486 
+2026-11-08 09:52:41.549670: val_loss -0.8726 
+2026-11-08 09:52:41.550585: Pseudo dice [0.9147] 
+2026-11-08 09:52:41.551489: Epoch time: 48.07 s 
+2026-11-08 09:52:41.552083: Yayy! New best EMA pseudo Dice: 0.7938 
+2026-11-08 09:52:43.036777:  
+2026-11-08 09:52:43.038168: Epoch 21 
+2026-11-08 09:52:43.038841: Current learning rate: 0.00092 
+2026-11-08 09:53:31.110504: train_loss -0.9489 
+2026-11-08 09:53:31.112325: val_loss -0.864 
+2026-11-08 09:53:31.113081: Pseudo dice [0.9078] 
+2026-11-08 09:53:31.113719: Epoch time: 48.07 s 
+2026-11-08 09:53:31.114267: Yayy! New best EMA pseudo Dice: 0.8052 
+2026-11-08 09:53:32.707173:  
+2026-11-08 09:53:32.708228: Epoch 22 
+2026-11-08 09:53:32.708960: Current learning rate: 0.00092 
