@@ -1,0 +1,16 @@
+
+# Large model and medical imaging files
+*.pth
+*.pt
+*.nii
+*.nii.gz
+*.nrrd
+*.mhd
+*.tar.gz
+*.zip
+
+# Python environments and temporary files
+.venv/
+__pycache__/
+*.pyc
+*~

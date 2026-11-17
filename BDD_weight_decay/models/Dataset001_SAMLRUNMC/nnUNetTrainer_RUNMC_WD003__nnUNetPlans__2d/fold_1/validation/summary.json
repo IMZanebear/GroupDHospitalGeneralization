@@ -1,0 +1,122 @@
+{
+    "foreground_mean": {
+        "Dice": 0.8977461576107651,
+        "FN": 4357.5,
+        "FP": 4527.166666666667,
+        "IoU": 0.8194627386679324,
+        "TN": 2619551.1666666665,
+        "TP": 50348.166666666664,
+        "n_pred": 54875.333333333336,
+        "n_ref": 54705.666666666664
+    },
+    "mean": {
+        "1": {
+            "Dice": 0.8977461576107651,
+            "FN": 4357.5,
+            "FP": 4527.166666666667,
+            "IoU": 0.8194627386679324,
+            "TN": 2619551.1666666665,
+            "TP": 50348.166666666664,
+            "n_pred": 54875.333333333336,
+            "n_ref": 54705.666666666664
+        }
+    },
+    "metric_per_case": [
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9217111625430562,
+                    "FN": 4153,
+                    "FP": 3052,
+                    "IoU": 0.8547906001854166,
+                    "TN": 2162222,
+                    "TP": 42413,
+                    "n_pred": 45465,
+                    "n_ref": 46566
+                }
+            },
+            "prediction_file": "/expanse/lustre/scratch/esun3/temp_project/nnUNet_results/Dataset001_SAMLRUNMC/nnUNetTrainer_RUNMC_WD003__nnUNetPlans__2d/fold_1/validation/RUNMC_Case00.nii.gz",
+            "reference_file": "/expanse/lustre/scratch/esun3/temp_project/nnUNet_preprocessed/Dataset001_SAMLRUNMC/gt_segmentations/RUNMC_Case00.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7785967948909248,
+                    "FN": 4174,
+                    "FP": 3245,
+                    "IoU": 0.6374609069585614,
+                    "TN": 2928656,
+                    "TP": 13045,
+                    "n_pred": 16290,
+                    "n_ref": 17219
+                }
+            },
+            "prediction_file": "/expanse/lustre/scratch/esun3/temp_project/nnUNet_results/Dataset001_SAMLRUNMC/nnUNetTrainer_RUNMC_WD003__nnUNetPlans__2d/fold_1/validation/RUNMC_Case06.nii.gz",
+            "reference_file": "/expanse/lustre/scratch/esun3/temp_project/nnUNet_preprocessed/Dataset001_SAMLRUNMC/gt_segmentations/RUNMC_Case06.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.865588176552826,
+                    "FN": 7622,
+                    "FP": 5165,
+                    "IoU": 0.7630281690140845,
+                    "TN": 2157880,
+                    "TP": 41173,
+                    "n_pred": 46338,
+                    "n_ref": 48795
+                }
+            },
+            "prediction_file": "/expanse/lustre/scratch/esun3/temp_project/nnUNet_results/Dataset001_SAMLRUNMC/nnUNetTrainer_RUNMC_WD003__nnUNetPlans__2d/fold_1/validation/RUNMC_Case07.nii.gz",
+            "reference_file": "/expanse/lustre/scratch/esun3/temp_project/nnUNet_preprocessed/Dataset001_SAMLRUNMC/gt_segmentations/RUNMC_Case07.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9413887228013622,
+                    "FN": 5869,
+                    "FP": 5404,
+                    "IoU": 0.8892676122745669,
+                    "TN": 2847316,
+                    "TP": 90531,
+                    "n_pred": 95935,
+                    "n_ref": 96400
+                }
+            },
+            "prediction_file": "/expanse/lustre/scratch/esun3/temp_project/nnUNet_results/Dataset001_SAMLRUNMC/nnUNetTrainer_RUNMC_WD003__nnUNetPlans__2d/fold_1/validation/RUNMC_Case20.nii.gz",
+            "reference_file": "/expanse/lustre/scratch/esun3/temp_project/nnUNet_preprocessed/Dataset001_SAMLRUNMC/gt_segmentations/RUNMC_Case20.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9346590909090909,
+                    "FN": 1693,
+                    "FP": 5345,
+                    "IoU": 0.8773333333333333,
+                    "TN": 2891745,
+                    "TP": 50337,
+                    "n_pred": 55682,
+                    "n_ref": 52030
+                }
+            },
+            "prediction_file": "/expanse/lustre/scratch/esun3/temp_project/nnUNet_results/Dataset001_SAMLRUNMC/nnUNetTrainer_RUNMC_WD003__nnUNetPlans__2d/fold_1/validation/RUNMC_Case21.nii.gz",
+            "reference_file": "/expanse/lustre/scratch/esun3/temp_project/nnUNet_preprocessed/Dataset001_SAMLRUNMC/gt_segmentations/RUNMC_Case21.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.944532997967331,
+                    "FN": 2634,
+                    "FP": 4952,
+                    "IoU": 0.8948958102416316,
+                    "TN": 2729488,
+                    "TP": 64590,
+                    "n_pred": 69542,
+                    "n_ref": 67224
+                }
+            },
+            "prediction_file": "/expanse/lustre/scratch/esun3/temp_project/nnUNet_results/Dataset001_SAMLRUNMC/nnUNetTrainer_RUNMC_WD003__nnUNetPlans__2d/fold_1/validation/RUNMC_Case24.nii.gz",
+            "reference_file": "/expanse/lustre/scratch/esun3/temp_project/nnUNet_preprocessed/Dataset001_SAMLRUNMC/gt_segmentations/RUNMC_Case24.nii.gz"
+        }
+    ]
+}
