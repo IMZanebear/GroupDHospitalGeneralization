@@ -1,0 +1,10 @@
+trainer,intensity,resolution,brightness_min,brightness_max,brightness_p,contrast_min,contrast_max,contrast_p,gamma_min,gamma_max,gamma_p,lowres_min,lowres_max,lowres_p
+nnUNetTrainer_RUNMC_Aug_off_off,off,off,1.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0
+nnUNetTrainer_RUNMC_Aug_off_mild,off,mild,1.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0,0.75,1.0,0.25
+nnUNetTrainer_RUNMC_Aug_off_strong,off,strong,1.0,1.0,0.0,1.0,1.0,0.0,1.0,1.0,0.0,0.5,1.0,0.25
+nnUNetTrainer_RUNMC_Aug_mild_off,mild,off,0.9,1.1,0.15,0.85,1.15,0.15,0.85,1.15,0.15,1.0,1.0,0.0
+nnUNetTrainer_RUNMC_Aug_mild_mild,mild,mild,0.9,1.1,0.15,0.85,1.15,0.15,0.85,1.15,0.15,0.75,1.0,0.25
+nnUNetTrainer_RUNMC_Aug_mild_strong,mild,strong,0.9,1.1,0.15,0.85,1.15,0.15,0.85,1.15,0.15,0.5,1.0,0.25
+nnUNetTrainer_RUNMC_Aug_strong_off,strong,off,0.8,1.2,0.15,0.7,1.3,0.15,0.7,1.5,0.15,1.0,1.0,0.0
+nnUNetTrainer_RUNMC_Aug_strong_mild,strong,mild,0.8,1.2,0.15,0.7,1.3,0.15,0.7,1.5,0.15,0.75,1.0,0.25
+nnUNetTrainer_RUNMC_Aug_strong_strong,strong,strong,0.8,1.2,0.15,0.7,1.3,0.15,0.7,1.5,0.15,0.5,1.0,0.25
